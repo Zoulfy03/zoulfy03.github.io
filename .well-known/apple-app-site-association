@@ -1,0 +1,19 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [ "BUH4492Z59.com.zoulfy.glassesassistant" ],
+        "components": [
+          {
+            "/": "/wearables",
+            "comment": "Meta AI callback (registration, permissions) for Vista AI."
+          },
+          {
+            "/": "/wearables/*",
+            "comment": "Meta AI callback with a sub-path."
+          }
+        ]
+      }
+    ]
+  }
+}
